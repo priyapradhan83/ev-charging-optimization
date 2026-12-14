@@ -51,7 +51,9 @@ Each forecaster drives the same EV charging scheduler over January 11 – Decemb
 - The MLP cut price error **70%** and charging cost **23%**
 - On this small tabular dataset (about 760 training days), gradient boosting beat the neural network on both measures
 
-![GBM training error](results/gbm_training_error.png)
+| Gradient boosting: error by boosting iteration | MLP: loss per epoch (early stopping at epoch 13) |
+|---|---|
+| ![GBM training error](results/gbm_training_error.png) | ![MLP loss](results/mlp_loss.png) |
 
 ## Also in this project: an LLM agent
 
